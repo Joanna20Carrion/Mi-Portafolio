@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://joanna20carrion.github.io/Mi-Portafolio/sitemap.xml
