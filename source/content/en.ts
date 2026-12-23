@@ -208,6 +208,15 @@ export const en: Content = {
     ],
     submittedLabel: "Under review",
     submitted: [{ year: "2026", text: "Full paper submitted", venue: "IEEE International Systems Conference (SysCon 2027)" }],
+    fundingLabel: "Funded research",
+    funding: [
+      {
+        period: "2024 – 2026",
+        title: "An electronic device for the detection of soldering errors and component layout on printed circuit boards",
+        detail: "Co-investigator. XIII Research Incentive Competition, UPC (PEN 40,000)",
+        url: "https://www.upc.edu.pe/transparencia-upc/investigaciones-con-recursos-upc/investigaciones-con-recursos-upc-2024-2025/",
+      },
+    ],
     scholar: "Google Scholar profile",
     pressLabel: "In the press",
     press: { title: "Research and technological innovation", outlet: "La Voz Revista Internacional", url: p.press },

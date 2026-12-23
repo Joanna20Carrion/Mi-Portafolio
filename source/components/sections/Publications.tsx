@@ -39,6 +39,31 @@ export default function Publications({ c }: { c: Content }) {
         </div>
       )}
 
+      {p.funding.length > 0 && (
+        <div className="mb-10">
+          <h3 className="text-sm font-medium text-muted">{p.fundingLabel}</h3>
+          <ul className="mt-4 divide-y divide-line border-y border-line">
+            {p.funding.map((f) => (
+              <li key={f.title}>
+                <a
+                  href={f.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group grid gap-2 py-6 sm:grid-cols-[5rem_1fr_auto] sm:gap-6"
+                >
+                  <span className="text-sm tabular-nums text-faint">{f.period}</span>
+                  <span>
+                    <span className="block text-pretty font-medium leading-snug transition-colors group-hover:text-link">{f.title}</span>
+                    <span className="mt-1.5 block text-sm text-muted">{f.detail}</span>
+                  </span>
+                  <ExternalIcon className="hidden size-4 text-faint transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-link sm:block" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
       <ol className="divide-y divide-line border-y border-line">
         {p.items.map((i) => (
           <li key={i.url}>

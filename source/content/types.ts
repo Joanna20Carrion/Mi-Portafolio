@@ -88,6 +88,8 @@ export interface Content {
     items: { year: string; title: string; venue: string; url: string }[];
     submittedLabel: string;
     submitted: { year: string; text: string; venue: string }[];
+    fundingLabel: string;
+    funding: { period: string; title: string; detail: string; url: string }[];
     scholar: string;
     pressLabel: string;
     press: { title: string; outlet: string; url: string };
