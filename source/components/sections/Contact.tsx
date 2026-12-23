@@ -2,13 +2,14 @@ import type { Content } from "@/content/types";
 import { links } from "@/content/links";
 import { asset } from "@/lib/asset";
 import CopyEmail from "../CopyEmail";
-import { DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon } from "../icons";
+import { DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon, ScholarIcon } from "../icons";
 
 export default function Contact({ c }: { c: Content }) {
   const k = c.contact;
   const items = [
     { href: links.linkedin, label: k.linkedin, sub: "in/joanna-carrion-perez", icon: <LinkedInIcon /> },
     { href: links.github, label: k.github, sub: "Joanna20Carrion", icon: <GitHubIcon /> },
+    { href: links.scholar, label: k.scholar, sub: "scholar.google.com", icon: <ScholarIcon /> },
   ];
   return (
     <section id="contact" aria-labelledby="contact-title" className="border-t border-line">
@@ -29,7 +30,7 @@ export default function Contact({ c }: { c: Content }) {
           <CopyEmail email={links.email} lang={c.lang} />
         </div>
 
-        <div className="mt-12 grid gap-3 sm:grid-cols-3">
+        <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {items.map((i) => (
             <a
               key={i.href}

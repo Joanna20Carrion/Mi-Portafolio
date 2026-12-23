@@ -1,11 +1,44 @@
 import type { Content } from "@/content/types";
 import Section from "../Section";
-import { ExternalIcon } from "../icons";
+import { links } from "@/content/links";
+import { ExternalIcon, ScholarIcon } from "../icons";
 
 export default function Publications({ c }: { c: Content }) {
   const p = c.publications;
   return (
-    <Section id="publications" title={p.title} intro={p.intro}>
+    <Section
+      id="publications"
+      title={p.title}
+      intro={p.intro}
+      aside={
+        <a
+          href={links.scholar}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-sm font-medium transition-colors hover:border-faint hover:text-link"
+        >
+          <ScholarIcon className="size-4" />
+          {p.scholar}
+        </a>
+      }
+    >
+      {p.submitted.length > 0 && (
+        <div className="mb-10">
+          <h3 className="text-sm font-medium text-muted">{p.submittedLabel}</h3>
+          <ul className="mt-4 divide-y divide-line border-y border-line">
+            {p.submitted.map((s) => (
+              <li key={s.text} className="grid gap-2 py-6 sm:grid-cols-[5rem_1fr] sm:gap-6">
+                <span className="text-sm tabular-nums text-faint">{s.year}</span>
+                <span>
+                  <span className="block text-pretty font-medium leading-snug">{s.text}</span>
+                  <span className="mt-1.5 block text-sm text-muted">{s.venue}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
       <ol className="divide-y divide-line border-y border-line">
         {p.items.map((i) => (
           <li key={i.url}>

@@ -4,6 +4,7 @@ export const links = {
   email: "joannacarrion14@gmail.com",
   linkedin: "https://www.linkedin.com/in/joanna-carrion-perez/",
   github: "https://github.com/Joanna20Carrion",
+  scholar: "https://scholar.google.com/citations?user=99Dxn9IAAAAJ",
   cv: "/cv/CV_Joanna_Carrion_Perez.pdf",
 };
 

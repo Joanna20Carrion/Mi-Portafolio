@@ -86,6 +86,9 @@ export interface Content {
     title: string;
     intro: string;
     items: { year: string; title: string; venue: string; url: string }[];
+    submittedLabel: string;
+    submitted: { year: string; text: string; venue: string }[];
+    scholar: string;
     pressLabel: string;
     press: { title: string; outlet: string; url: string };
   };
@@ -97,12 +100,19 @@ export interface Content {
     certsTitle: string;
     certs: { title: string; issuer: string; year?: string }[];
   };
+  service: {
+    title: string;
+    intro: string;
+    reviewTitle: string;
+    reviews: { venue: string; years: string; role: string }[];
+  };
   contact: {
     title: string;
     text: string;
     email: string;
     linkedin: string;
     github: string;
+    scholar: string;
     cv: string;
   };
   footer: { rights: string; top: string };

@@ -7,6 +7,7 @@ import Education from "./sections/Education";
 import Skills from "./sections/Skills";
 import Projects from "./sections/Projects";
 import Publications from "./sections/Publications";
+import Service from "./sections/Service";
 import Awards from "./sections/Awards";
 import Contact from "./sections/Contact";
 
@@ -25,6 +26,7 @@ export default function Portfolio({ c }: { c: Content }) {
         <Skills c={c} />
         <Projects c={c} />
         <Publications c={c} />
+        <Service c={c} />
         <Awards c={c} />
         <Contact c={c} />
       </main>
