@@ -104,7 +104,8 @@ export interface Content {
     title: string;
     intro: string;
     reviewTitle: string;
-    reviews: { venue: string; years: string; role: string }[];
+    reviews: { venue: string; years: string; role: string; proofs?: { label: string; url: string }[] }[];
+    proofLabel: string;
   };
   contact: {
     title: string;

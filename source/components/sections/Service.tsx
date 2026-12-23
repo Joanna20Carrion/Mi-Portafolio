@@ -1,5 +1,6 @@
 import type { Content } from "@/content/types";
 import Section from "../Section";
+import { ExternalIcon } from "../icons";
 
 export default function Service({ c }: { c: Content }) {
   const v = c.service;
@@ -13,6 +14,22 @@ export default function Service({ c }: { c: Content }) {
             <span>
               <span className="block text-[15px] font-medium">{r.venue}</span>
               <span className="block text-sm text-muted">{r.role}</span>
+              {r.proofs && r.proofs.length > 0 && (
+                <span className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                  {r.proofs.map((pf) => (
+                    <a
+                      key={pf.url}
+                      href={pf.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-link underline decoration-line underline-offset-4 hover:decoration-current"
+                    >
+                      {v.proofLabel} {pf.label}
+                      <ExternalIcon className="size-3.5" />
+                    </a>
+                  ))}
+                </span>
+              )}
             </span>
           </li>
         ))}

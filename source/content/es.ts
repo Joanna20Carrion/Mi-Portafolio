@@ -357,13 +357,14 @@ export const es: Content = {
   service: {
     title: "Servicio académico",
     intro: "Reviso artículos para congresos internacionales como parte de sus comités técnicos de programa.",
+    proofLabel: "Lista del comité",
     reviewTitle: "Revisión de artículos en congresos",
     reviews: [
       { venue: "IEEE International Systems Conference (SysCon)", years: "2026, 2027", role: "Revisora del comité técnico de programa" },
       { venue: "IEEE International Conference on Recent Advances in Systems Science and Engineering (RASSE)", years: "2024, 2025, 2026", role: "Revisora del comité técnico de programa" },
       { venue: "IEEE International Symposium on Systems Engineering (ISSE)", years: "2026", role: "Revisora del comité técnico de programa" },
-      { venue: "IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)", years: "2024", role: "Revisora del comité técnico de programa" },
-      { venue: "ICSINTESA e icsinteXa", years: "2024, 2025, 2027", role: "Revisora del comité técnico de programa" },
+      { venue: "IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)", years: "2024", role: "Revisora del comité técnico de programa" , proofs: [{ label: "2024", url: "https://doi.org/10.1109/MCSoC64144.2024.00008" }] },
+      { venue: "ICSINTESA e icsinteXa", years: "2024, 2025, 2027", role: "Revisora del comité técnico de programa" , proofs: [{ label: "2024", url: "https://ieeexplore.ieee.org/document/10748238" }, { label: "2025", url: "https://ieeexplore.ieee.org/document/11413742" }] },
       { venue: "ICAIMAT", years: "2023", role: "Miembro del comité técnico de programa" },
     ],
   },
