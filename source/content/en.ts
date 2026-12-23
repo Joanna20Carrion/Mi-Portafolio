@@ -267,7 +267,7 @@ export const en: Content = {
       { venue: "IEEE International Symposium on Systems Engineering (ISSE)", years: "2026", role: "Technical program committee reviewer" },
       { venue: "IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)", years: "2024", role: "Technical program committee reviewer" , proofs: [{ label: "2024", url: "https://doi.org/10.1109/MCSoC64144.2024.00008" }] },
       { venue: "ICSINTESA and icsinteXa", years: "2024, 2025, 2027", role: "Technical program committee reviewer" , proofs: [{ label: "2024", url: "https://ieeexplore.ieee.org/document/10748238" }, { label: "2025", url: "https://ieeexplore.ieee.org/document/11413742" }] },
-      { venue: "ICAIMAT", years: "2023", role: "Technical program committee member" },
+      { venue: "ICAIMAT", years: "2022", role: "Technical program committee member" },
     ],
   },
   contact: {
