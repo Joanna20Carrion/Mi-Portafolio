@@ -207,7 +207,10 @@ export const en: Content = {
       { year: "2022", title: "Competencias digitales y el aprendizaje-servicio en docentes de educación de una universidad pública de la ciudad de Lima en tiempos de SARS-CoV-2", venue: "Revista Latinoamericana de Estudios Educativos", url: p.redalyc },
     ],
     submittedLabel: "Under review",
-    submitted: [{ year: "2026", text: "Full paper submitted", venue: "IEEE International Systems Conference (SysCon 2027)" }],
+    submitted: [
+      { year: "2026", text: "Full paper submitted", venue: "IEEE International Systems Conference (SysCon 2027)" },
+      { year: "2026", text: "Review article submitted", venue: "Ingeniería e Investigación, Universidad Nacional de Colombia" },
+    ],
     fundingLabel: "Funded research",
     funding: [
       {
